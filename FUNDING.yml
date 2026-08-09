@@ -1,0 +1,4 @@
+# Org-wide default: applies to every bayerlink repository without its own.
+# The protocol and its tools are maintained alongside the np2hw/revela image
+# pipeline work; sponsoring supports all of it.
+github: [lanserge]
